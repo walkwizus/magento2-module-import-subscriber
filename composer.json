@@ -1,0 +1,22 @@
+{
+    "name": "walkwizus/magento2-module-import-subscriber",
+    "description": "Import Newsletter Subscribers",
+    "type": "magento2-module",
+    "license": "OSL-3.0",
+    "authors": [
+        {
+            "name": "Jimmy Carricart",
+            "email": "jimmy@walkwizus.fr"
+        }
+    ],
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "Walkwizus\\ImportSubscriber\\": ""
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
